@@ -1,0 +1,16 @@
+.sidebar-user {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--clr-border);
+}
+.sidebar-user-info { overflow: hidden; }
+.sidebar-user-email {
+  font-size: 0.78rem;
+  color: var(--clr-text-2);
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
